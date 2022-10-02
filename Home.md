@@ -1,4 +1,4 @@
-Welcome to ourMAIS HACKS 2022 wiki!
+Welcome to our **MAIS HACKS 2022** wiki!
 
 The team: **Sabrina Mansour, Sehr Moosabhoy, Ryan Reszetnik, Theo Ghanem**
 
